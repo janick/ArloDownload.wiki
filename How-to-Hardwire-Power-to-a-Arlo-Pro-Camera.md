@@ -36,7 +36,7 @@ Mount the DC-DC converter near the camera, using tie wraps to secure the USB cab
 
 **7. Wire the AC-to-DC converter.**
 
-Cut the 12VDC automotive adaptor from the AC-DC converter. Remove the outer insulation to expose the red and black wires. Connect the red wire to the ribber landscaping wire, and the other to the black.
+Cut the 12VDC automotive adaptor from the AC-DC converter. Remove the outer insulation to expose the red and black wires. Connect the red wire to the ribbed landscaping wire, and the other to the black.
 
 **8. Plug the AC-DC converter.**
 
