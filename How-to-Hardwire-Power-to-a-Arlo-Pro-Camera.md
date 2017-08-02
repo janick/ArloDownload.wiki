@@ -1,6 +1,6 @@
-Note: _I would normally have written this in the NetGear Alro Community forums, but the forums do not accept my very long password I used for the Arlo site itself. As I am not about to compromise the security of my video system to match their weakest site, I'm writing those instructions here._
+Note: _Same instructions available on the NetGear community [here](https://community.netgear.com/t5/Arlo-Pro/How-to-Hardwire-Power-to-Arlo-Pro-Cameras/td-p/1338479)._
 
-Arlo's quoted 4 month battery life is baed on an average of 5 mins of active recording a day. If, like me, you have the camera recording a lot of activity, the battery can drain in less than a week. If the camera is not in a convenient location to recharge, that is not workable. Hard-wiring the power to the camera is the only solution.
+Arlo's quoted 4 month battery life is based on an average of 5 mins of active recording a day. If, like me, you have the camera recording a lot of activity, the battery can drain in less than a week. If the camera is not in a convenient location to recharge, that is not workable. Hard-wiring the power to the camera is the only solution.
 
 **1. Order the following:***
 
