@@ -49,3 +49,5 @@ Cut the 12VDC automotive adaptor from the AC-DC converter. Remove the outer insu
 **8. Plug the AC-DC converter.**
 
 Plug in the AC-DC converter into a wall outlet, and you should now see you camera display a "power" symbol rather than a battery symbol.
+
+![Power](http://imgur.com/a/8yTSG)
