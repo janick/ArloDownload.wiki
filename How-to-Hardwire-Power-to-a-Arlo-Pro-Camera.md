@@ -18,13 +18,19 @@ The battery requires a USB link that supports Qualcomm's FastCharge protocol, an
 
 The female USB connector on the camera is recessed to be water resistant. The male connector on the supplied cable is shaped to create a relatively good seal when properly seated. However, a regular USB male connector is too large and will not seat correctly. Using a sharp blade, shave the USB connector on the DC-DC converter until it can be fully seated into the camera.
 
+![Shaved Connector](http://i.imgur.com/Ysn7pjRh.jpg)
+
 **4. Seal the USB connection.**
 
 Using silicone caulk, seal the USB connection to prevent water damage.
 
+![Caulked](http://i.imgur.com/Z3xw7WIh.jpg)
+
 **5. Attach mount.**
 
 Unfortunately, the tightening screw on fixed wall mounts cannot be used with the USB cable in place. It needs to be removed, and the mounting screw must be tightened directly, using a pair of pliers.
+
+![Mount](http://i.imgur.com/loWonLah.jpg)
 
 **6. Wire DC-DC converter.**
 
@@ -33,6 +39,8 @@ Attach landscaping wire to DC-DC converter. Make sure to connect the ribbed cond
 **6. Mount DC-DC converter near camera.**
 
 Mount the DC-DC converter near the camera, using tie wraps to secure the USB cable to the wall mount. Run the landscaping wire to the location of the AC-DC converter. The latter should be located near a 110V outlet, preferably in a sheltered location.
+
+![Install](http://i.imgur.com/csUrmI6h.jpg)
 
 **7. Wire the AC-to-DC converter.**
 
