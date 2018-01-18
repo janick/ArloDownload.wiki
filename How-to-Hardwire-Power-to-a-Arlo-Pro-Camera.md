@@ -4,7 +4,7 @@ Arlo's quoted 4 month battery life is based on an average of 5 mins of active re
 
 **1. Order the following:***
 
-* One waterproof USB DC-DC converter for each camera: https://www.amazon.com/gp/product/B01N9BUI93
+* One waterproof USB DC-DC converter for each camera: https://www.amazon.com/gp/product/B00NH8ROMY
 
 * One AC-to-DC converter: https://www.amazon.com/gp/product/B01KHWY22C
 
